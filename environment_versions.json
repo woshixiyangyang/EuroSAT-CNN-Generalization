@@ -1,0 +1,10 @@
+{
+  "Python": "3.13.18",
+  "torch": "2.14.1+cpu",
+  "torchvision": "0.29.1+cpu",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "scikit-learn": "1.6.1",
+  "matplotlib": "3.10.0",
+  "_note": "Versions reported by the original Colab session; not a GPU guarantee."
+}

@@ -1,0 +1,10 @@
+# Compatible versions can depend on your CPU/GPU runtime.
+# For Colab, PyTorch and Torchvision are normally pre-installed.
+torch
+torchvision
+numpy
+pandas
+scikit-learn
+matplotlib
+Pillow
+notebook
