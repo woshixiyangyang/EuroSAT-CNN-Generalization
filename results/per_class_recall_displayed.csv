@@ -1,0 +1,11 @@
+Class,Baseline (%),Augmentation (%),Augmentation + L2 (%),B - Baseline (pp)
+River,60.20,78.57,79.59,19.39
+Pasture,69.23,65.38,76.92,7.69
+PermanentCrop,70.10,77.32,76.29,6.19
+HerbaceousVegetation,64.10,70.94,70.09,5.98
+Residential,90.52,96.55,95.69,5.17
+Forest,81.03,74.14,86.21,5.17
+SeaLake,92.24,94.83,93.97,1.72
+Industrial,87.76,85.71,86.73,-1.02
+AnnualCrop,91.38,89.66,88.79,-2.59
+Highway,57.14,55.10,48.98,-8.16

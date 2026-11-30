@@ -1,0 +1,4 @@
+Model,Train Acc (%),Val Acc (%),Gap (pp),Test Acc (%),Test Macro F1
+Baseline,89.2449,78.2857,10.9592,77.1429,0.7632
+Augmentation,83.1224,81.6190,1.5034,79.6190,0.7879
+Augmentation + L2,84.3061,82.2857,2.0204,80.9524,0.8007
